@@ -1,0 +1,339 @@
+:root {
+    --bg-color: #0d0d0d;
+    --text-color: #ffffff;
+    --accent-color: #e5a35c; /* Tilla rang */
+    --secondary-color: #1a1a1a;
+    --gray-text: #a0a0a0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Inter', sans-serif;
+    line-height: 1.6;
+}
+
+i {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    color: var(--accent-color);
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 80px 20px;
+}
+
+/* Navigatsiya */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 50px;
+    position: fixed;
+    width: 100%;
+    z-index: 100;
+    background: rgba(13, 13, 13, 0.9);
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--gray-text);
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--accent-color);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero .subtitle {
+    font-size: 1rem;
+    letter-spacing: 5px;
+    color: var(--gray-text);
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: var(--accent-color);
+    display: block;
+    margin-top: -10px;
+}
+
+.hero .description {
+    max-width: 600px;
+    color: var(--gray-text);
+    margin-bottom: 40px;
+}
+
+.btn {
+    padding: 15px 40px;
+    background-color: var(--accent-color);
+    color: #000000;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(238, 243, 238, 0.953);
+}
+
+/* About Section */
+.about .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 100px;
+    align-items: center;
+}
+
+.section-tag {
+    color: var(--accent-color);
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about h2 {
+    font-size: 3rem;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.about-image .image-placeholder {
+    width: 100%;
+    aspect-ratio: 1/1.2;
+    background-color: #cceb07;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10rem;
+    color: #0bb319;
+    border: 1px solid #c5c2c2;
+}
+
+/* Projects Section */
+.project-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    border-bottom: 1px solid #e0e0e3;
+    transition: 0.3s;
+}
+
+.project-item:hover {
+    padding-left: 20px;
+    border-color: var(--accent-color);
+}
+
+.project-info h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.project-category {
+    font-size: 0.8rem;
+    color: var(--red-text);
+}
+
+/* Skills Section */
+.skills-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px 100px; /* Bloklar orasini kengaytirish */
+    width: 100%;
+    margin-top: 50px;
+}
+
+.skill-item {
+    width: 100%;
+}
+
+.skill-name {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #ffffff;
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+}
+
+.progress-bar {
+    height: 4px; 
+    background-color: rgba(249, 7, 63, 0.15);
+    width: 100%;
+}
+
+.progress {
+    height: 100%;
+    background-color: var(--accent-color);
+}
+
+/* Contact & Footer */
+.contact {
+    text-align: center;
+}
+
+.contact h2 {
+    font-size: 4rem;
+    margin-bottom: 30px;
+}
+
+.btn-outline {
+    display: inline-block;
+    padding: 15px 50px;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    text-decoration: none;
+    margin-top: 30px;
+}
+
+footer {
+    padding: 50px;
+    border-top: 1px solid #9f1d1d;
+    display: flex;
+    justify-content: space-between;
+    color: var(--gray-text);
+    font-size: 0.8rem;
+}
+
+.socials a {
+    color: var(--text-color);
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.view-project {
+    display: inline-block;
+    margin-top: 10px;
+    font-size: 0.8rem;
+    color: var(--accent-color);
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: 0.3s;
+}
+
+.view-project:hover {
+    border-bottom: 1px solid var(--accent-color);
+    letter-spacing: 1px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+}
+
+.main-logo {
+    height: 70px;
+    width: auto;  /* Proporsiyani saqlash uchun */
+    transition: transform 0.4s ease; /* Sichqoncha borganda effekt berish uchun */
+    filter: drop-shadow(0 0 6px rgba(221, 196, 8, 0.694)); /* Logoga mayin nur berish */
+}
+
+.main-logo:hover {
+    transform: scale(1.1);
+}
+
+/* --- Umumiy fon sozlamalari --- */
+section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    z-index: 1;
+    overflow: hidden;
+}
+
+/* --- Ustki filtr (Overlay) --- */
+section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65);
+    z-index: -1;
+}
+
+/* --- Har bir bo'lim uchun rasm ulash --- */
+.hero { background-image: url("/static/images/hero_bg.png"); }
+.about { background-image: url("/static/images/about_bg.png"); }
+.projects { background-image: url("/static/images/work_bg.png"); }
+.skills { background-image: url("/static/images/skills_bg.png"); }
+.contact { background-image: url("/static/images/contact_bg.png"); }
+
+/* --- Matnni o'qishni osonlashtirish --- */
+.hero-content, .about-content, .container {
+    position: relative;
+    z-index: 2;   /* Overlaydan balandda bo'lishini ta'minlaydi */
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 5rem; 
+    color: #ffffff;
+    text-shadow: 2px 2px 10px rgba(208, 12, 12, 0.5);
+}
+
+.subtitle {
+    color: var(--accent-color);
+}
+
+.section-tag {
+    color: var(--accent-color);
+    text-shadow: none;
+}

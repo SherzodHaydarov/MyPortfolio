@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en/uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sherzod Khaydarov | Backend Developer Portfolio</title>
+    <link rel="icon" type="image/png" href="{{ url_for('static', path='/favicon.png') }}">
+    <link rel="stylesheet" href="{{ url_for('static', path='/styles.css') }}">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo-container">
+            <a href="/">
+                <img src="{{ url_for('static', path='/logo.png') }}" alt="K.S. Logo" class="main-logo">
+            </a>
+        </div>
+        <ul>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#work">WORK</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <div class="hero-content">
+            <p class="subtitle">BACKEND DEVELOPER & ENGINEER</p>
+            <h1>Sherzod <span>Khaydarov</span></h1>
+            <p class="description">
+                I build robust server-side architectures and scalable API solutions. <br>
+                Turning complex logic into efficient, high-performance systems.
+            </p>
+            <div class="hero-btns">
+                <a href="#work" class="btn">VIEW MY WORK</a>
+                <a href="https://t.me/SherzodKhaydarov" target="_blank" class="btn-outline">HIRE ME</a>
+            </div>
+        </div>
+        <div class="scroll-indicator"></div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-text">
+                <p class="section-tag">ABOUT ME</p>
+                <h2>Building the <i>core</i>,<br>one request at a time</h2>
+                <p>Backend yo'nalishida murakkab tizimlarni loyihalash va ma'lumotlar bilan ishlashga ixtisoslashganman. Mening yondashuvim - toza kod, xavfsizlik va yuqori tezlikni uyg'unlashtirishdir.</p>
+                <p>Bo'sh vaqtimda yangi algoritmlar ustida ishlashni va tizimli muammolarga optimal yechim topishni yoqtiraman.</p>
+            </div>
+            <div class="about-image">
+                <img src="{{ url_for('static', path='/about-image.png') }}" alt="Sherzod Khaydarov" style="width: 70%; border: 1px solid #333;">
+            </div>
+        </div>
+    </section>
+
+    <section id="work" class="projects">
+        <div class="container">
+            <p class="section-tag">SELECTED WORK</p>
+            <h2 class="section-title">Featured <i>Projects</i></h2>
+
+            <div class="project-list">
+                <div class="project-item">
+                    <div class="project-info">
+                        <h3>Digital Business Card</h3>
+                        <p>Interactive vCard for developers. Integrated with FastAPI for dynamic data rendering.</p>
+                        <a href="{{ url_for('static', path='/vizitka.html') }}" target="_blank" class="view-link"><b>View Live Demo</b> →</a>
+                    </div>
+                    <span class="project-category"><b>PYTHON / FASTAPI</b></span>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-info">
+                        <h3>FastAPI E-Commerce API</h3>
+                        <p>RESTful API with JWT authentication and PostgreSQL integration.</p>
+                    </div>
+                    <span class="project-category"><b>BACKEND DEV</b></span>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-info">
+                        <h3>Real-time Chat Engine</h3>
+                        <p>Scalable WebSocket server built for high-concurrency messaging.</p>
+                    </div>
+                    <span class="project-category"><b>SYSTEM DESIGN</b></span>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-info">
+                        <h3>Data Processing Microservice</h3>
+                        <p>Automated pipeline for cleaning and analyzing large datasets.</p>
+                    </div>
+                    <span class="project-category"><b>PYTHON / DOCKER</b></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <div class="container">
+            <p class="section-tag">EXPERTISE</p>
+            <h2 class="section-title"><i>Skills</i> & Tools</h2>
+            <div class="skills-grid">
+                <div class="skill">
+                    <div class="skill-name"><i>Python / FastAPI - </i> <span>60%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name">
+                        <span> <i>PostgreSQL / Redis - </i> </span>
+                        <span> 50%</span>
+                    </div>
+                    <div class="progress-bar"><div class="progress" style="width:  50%;"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name"><i>Docker / Linux - </i><span>60%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+                </div>
+                <div class="skill">
+                    <div class="skill-name"><i>C / Algorithms - </i><span>50%</span></div>
+                    <div class="progress-bar"><div class="progress" style="width: 50%;"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <p class="section-tag">GET IN TOUCH</p>
+            <h2>Let's build something <i>amazing</i></h2>
+            <p>Yangi loyihangiz bormi? Aloqaga chiqing va birgalikda ajoyib narsalar yasaymiz.</p><br>
+            <a href="https://github.com/SherzodHaydarov"  class="btn">GitHub</a><br><br>
+            <a href="tel:+998978041188" class="contact-link">Phone Number</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Sherzod Khaydarov. All rights reserved.</p>
+        <div class="socials">
+            <a href="mailto:sherzodkhaydarov0888@gmail.com" target="_blank">EMAIL</a>
+            <a href="https://t.me/SherzodKhaydarov" target="_blank">TELEGRAM</a>
+            <a href="https://www.linkedin.com/in/sherzod-haydarov-7912b2292" target="_blank">LINKEDIN</a>
+    </footer>
+
+</body>
+</html>
