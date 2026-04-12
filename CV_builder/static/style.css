@@ -1,0 +1,21 @@
+body {
+    background-color: #579e5d;
+    font-family: 'Inter', sans-serif;
+}
+
+.cv-card {
+    transition: transform 0.3s ease;
+}
+
+.cv-card:hover {
+    transform: translateY(-5px);
+}
+
+@media print {
+    .no-print {
+        display: none;
+    }
+    body {
+        background: rgb(109, 101, 101);
+    }
+}

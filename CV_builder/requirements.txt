@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+python-dotenv
+redis
+jinja2
+python-multipart
+sudo apt install redis-tools
+groq
+reportlab
+weasyprint
